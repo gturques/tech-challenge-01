@@ -1,0 +1,12 @@
+# Dados originais da Olist: baixar do Kaggle (link no README)
+dados/
+
+# Credenciais
+.env
+*credentials*.json
+*service-account*.json
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/

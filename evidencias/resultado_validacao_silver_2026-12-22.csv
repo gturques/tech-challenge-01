@@ -1,0 +1,55 @@
+resultado_geral,status,tabela,grupo,teste,ocorrencias
+SILVER APROVADA,ALERTA,geolocation,6 Alerta conhecido,coordenada fora do Brasil (excluida da geolocation_cep),31
+SILVER APROVADA,ALERTA,order_reviews,6 Alerta conhecido,avaliacao antiga do mesmo pedido (filtre fl_ultima_do_pedido),551
+SILVER APROVADA,ALERTA,orders,6 Alerta conhecido,CEP do cliente sem coordenada,279
+SILVER APROVADA,ALERTA,orders,6 Alerta conhecido,datas de envio fora de ordem (fl_datas_incoerentes),1382
+SILVER APROVADA,ALERTA,orders,6 Alerta conhecido,entregue sem data (fl_entregue_sem_data),8
+SILVER APROVADA,ALERTA,products,6 Alerta conhecido,produto sem categoria na origem,610
+SILVER APROVADA,OK,customers,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,geolocation,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,order_items,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,order_payments,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,order_reviews,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,orders,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,product_category_name_translation,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,products,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,sellers,1 Contagem,linhas iguais na bronze e na silver,0
+SILVER APROVADA,OK,geolocation,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,order_items,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,order_payments,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,order_reviews,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,orders,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,products,2 Conversao,valores perdidos na conversao de tipo,0
+SILVER APROVADA,OK,customers,3 Chave,customer_id nulo ou repetido,0
+SILVER APROVADA,OK,geolocation_cep,3 Chave,CEP nulo ou repetido,0
+SILVER APROVADA,OK,order_items,3 Chave,order_id + order_item_id nulo ou repetido,0
+SILVER APROVADA,OK,order_payments,3 Chave,order_id + payment_sequential nulo ou repetido,0
+SILVER APROVADA,OK,order_reviews,3 Chave,review_id + order_id nulo ou repetido,0
+SILVER APROVADA,OK,orders,3 Chave,order_id nulo ou repetido,0
+SILVER APROVADA,OK,product_category_name_translation,3 Chave,categoria nula ou repetida,0
+SILVER APROVADA,OK,products,3 Chave,product_id nulo ou repetido,0
+SILVER APROVADA,OK,sellers,3 Chave,seller_id nulo ou repetido,0
+SILVER APROVADA,OK,order_items,4 Relacionamento,item sem pedido,0
+SILVER APROVADA,OK,order_items,4 Relacionamento,item sem produto,0
+SILVER APROVADA,OK,order_items,4 Relacionamento,item sem vendedor,0
+SILVER APROVADA,OK,order_payments,4 Relacionamento,pagamento sem pedido,0
+SILVER APROVADA,OK,order_reviews,4 Relacionamento,avaliacao sem pedido,0
+SILVER APROVADA,OK,orders,4 Relacionamento,pedido sem cliente,0
+SILVER APROVADA,OK,customers,5 Dominio,CEP fora de 5 digitos,0
+SILVER APROVADA,OK,customers,5 Dominio,UF invalida,0
+SILVER APROVADA,OK,geolocation,5 Dominio,UF invalida,0
+SILVER APROVADA,OK,geolocation_cep,5 Dominio,"CEP sem coordenada, cidade ou UF",0
+SILVER APROVADA,OK,order_items,5 Dominio,preco ou frete vazio ou negativo,0
+SILVER APROVADA,OK,order_payments,5 Dominio,parcelas menor que 1,0
+SILVER APROVADA,OK,order_payments,5 Dominio,sequencia menor que 1,0
+SILVER APROVADA,OK,order_payments,5 Dominio,tipo de pagamento desconhecido,0
+SILVER APROVADA,OK,order_payments,5 Dominio,valor vazio ou negativo,0
+SILVER APROVADA,OK,order_reviews,5 Dominio,nota fora de 1 a 5,0
+SILVER APROVADA,OK,order_reviews,5 Dominio,pedido sem exatamente uma avaliacao marcada como ultima,0
+SILVER APROVADA,OK,orders,5 Dominio,aprovacao ou entrega antes da compra,0
+SILVER APROVADA,OK,orders,5 Dominio,sem data de compra ou de prazo,0
+SILVER APROVADA,OK,orders,5 Dominio,status desconhecido,0
+SILVER APROVADA,OK,products,5 Dominio,categoria sem nome em portugues ou ingles,0
+SILVER APROVADA,OK,products,5 Dominio,medida negativa,0
+SILVER APROVADA,OK,sellers,5 Dominio,CEP fora de 5 digitos,0
+SILVER APROVADA,OK,sellers,5 Dominio,UF invalida,0

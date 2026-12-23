@@ -1,0 +1,53 @@
+status,grupo,conferencia,esperado,encontrado
+OK,VEREDITO,GOLD APROVADA,42,42
+OK,1. Linhas,fato_itens = silver.order_items,112650,112650
+OK,1. Linhas,fato_pedidos = silver.orders,99441,99441
+OK,1. Linhas,segmentacao_clientes = clientes com venda válida,94983,94983
+OK,2. Chave repetida ou nula,fato_itens (order_id + order_item_id),0,0
+OK,2. Chave repetida ou nula,fato_pedidos (order_id),0,0
+OK,2. Chave repetida ou nula,resumo_atraso_nota (faixa_entrega),0,0
+OK,2. Chave repetida ou nula,resumo_categoria (categoria),0,0
+OK,2. Chave repetida ou nula,resumo_mensal (mes_compra),0,0
+OK,2. Chave repetida ou nula,resumo_pagamento (meio_pagamento + faixa_parcelas),0,0
+OK,2. Chave repetida ou nula,resumo_rota (uf_vendedor + uf_cliente),0,0
+OK,2. Chave repetida ou nula,resumo_uf (uf_cliente),0,0
+OK,2. Chave repetida ou nula,resumo_vendedor (seller_id),0,0
+OK,2. Chave repetida ou nula,retencao_clientes (mes_inicio_retencao + mes_desde_primeira),0,0
+OK,2. Chave repetida ou nula,segmentacao_clientes (customer_unique_id),0,0
+OK,3. Valores (R$),frete: fato_pedidos = silver,2251909.54,2251909.54
+OK,3. Valores (R$),meios de pagamento somados = valor pago,16008872.12,16008872.12
+OK,3. Valores (R$),pagamentos: fato_pedidos = silver,16008872.12,16008872.12
+OK,3. Valores (R$),pago: resumo_pagamento = vendas do período,15686469.07,15686469.07
+OK,3. Valores (R$),produtos: fato_pedidos = silver,13591643.7,13591643.7
+OK,3. Valores (R$),total: fato_itens = fato_pedidos,15843553.24,15843553.24
+OK,3. Valores (R$),total: resumo_categoria = vendas do período,15683706.74,15683706.74
+OK,3. Valores (R$),total: resumo_mensal = vendas válidas,15735527.03,15735527.03
+OK,3. Valores (R$),total: resumo_rota = vendas do período,15683706.74,15683706.74
+OK,3. Valores (R$),total: resumo_uf = vendas do período,15683706.74,15683706.74
+OK,3. Valores (R$),total: resumo_vendedor = vendas do período,15683706.74,15683706.74
+OK,3. Valores (R$),total: segmentacao_clientes = vendas válidas,15735527.03,15735527.03
+OK,4. Contagens,atrasados: resumo_uf = fato_pedidos,6531,6531
+OK,4. Contagens,clientes que recompraram = com dias até o 2º pedido,2887,2887
+OK,4. Contagens,meses no período de análise,20,20
+OK,4. Contagens,pedidos de cliente novo = clientes,94983,94983
+OK,4. Contagens,pedidos: resumo_atraso_nota = entregas do período,96203,96203
+OK,4. Contagens,pedidos: resumo_uf = vendas do período,97905,97905
+OK,5. Conteúdo inválido,cancelado sem etapa ou nota baixa sem motivo,0,0
+OK,5. Conteúdo inválido,distância acima de 4.500 km,0,0
+OK,5. Conteúdo inválido,entrega medida sem dias ou sem indicador de atraso,0,0
+OK,5. Conteúdo inválido,etapa de entrega negativa,0,0
+OK,5. Conteúdo inválido,"item sem categoria em inglês, vendedor ou rota",0,0
+OK,5. Conteúdo inválido,nota fora de 1 a 5,0,0
+OK,5. Conteúdo inválido,"pedido sem cliente, UF, região ou mês",0,0
+OK,5. Conteúdo inválido,"pedido sem dia, hora, faixa ou categoria",0,0
+OK,5. Conteúdo inválido,retenção acima de 100% ou grupo sem mês 0,0,0
+OK,5. Conteúdo inválido,valor negativo,0,0
+INFO,6. Números para conhecer,clientes que compraram mais de uma vez (%),,3.04
+INFO,6. Números para conhecer,entregas com atraso (%),,6.79
+INFO,6. Números para conhecer,itens sem distância (CEP fora da base de CEPs),,555
+INFO,6. Números para conhecer,nota média com atraso,,2.27
+INFO,6. Números para conhecer,nota média no prazo,,4.29
+INFO,6. Números para conhecer,pedidos (vendas válidas do período),,97905
+INFO,6. Números para conhecer,pedidos cancelados (%),,0.63
+INFO,6. Números para conhecer,valor pago em pedidos cancelados (R$),,143255.6
+INFO,6. Números para conhecer,valor total vendido (R$),,15683706.74
