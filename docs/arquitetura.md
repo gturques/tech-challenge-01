@@ -23,7 +23,7 @@ O script [`historico/6_backup_silver.sql`](../historico/6_backup_silver.sql) cop
 
 ## Camadas
 
-**Bronze.** Cópia fiel dos arquivos da Olist, com todas as colunas como texto. O script de carga [ainda não está no repositório](../sql/01_bronze/README.md).
+**Bronze.** Cópia fiel dos arquivos da Olist, com todas as colunas como texto. O [passo a passo da carga](../sql/01_bronze/README.md) foi reconstruído a partir dos arquivos originais.
 
 **Silver.** Mesmos dados com tipo correto, texto padronizado e problemas sinalizados. Nenhuma linha é apagada. Acrescenta a `geolocation_cep`, com uma linha por CEP.
 

@@ -44,7 +44,7 @@ Bronze e silver mantêm os nomes da origem, em inglês. A gold usa termos de neg
 
 | Etapa | Entrega | Situação |
 | --- | --- | --- |
-| 1. Carga da bronze | Dados da Olist no BigQuery | Feita; falta incluir o script |
+| 1. Carga da bronze | Dados da Olist no BigQuery | Feita |
 | 2. Tratamento da silver | Tabelas limpas e validadas | Aprovada |
 | 3. Criação da gold | Tabelas de negócio validadas | Aprovada |
 | 4. Painel | Looker Studio | A fazer |
