@@ -61,6 +61,7 @@ Os scripts de criação substituem as tabelas existentes e podem ser rodados de 
 
 ## Documentação
 
+- [Documento de domínio](docs/dominio.md)
 - [Arquitetura e decisões](docs/arquitetura.md)
 - [Dicionário de dados](docs/dicionario_dados.md)
 - [Validação da silver](docs/validacao_silver.md)
